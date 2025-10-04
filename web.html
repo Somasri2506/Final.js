@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Quiz Event</title>
+  <link rel="stylesheet" href="web.css">
+  <script src="web.js"></script>
+</head>
+
+<body>
+
+  <div class="section" id="registration">
+    <h2> Student Registration</h2>
+    <label>Name: <input type="text" id="name" /></label>
+    <label>Email: <input type="email" id="email" /></label>
+    <label>Age: <input type="number" id="age" /></label>
+    <button onclick="register()">Register</button>
+    <p id="regError" style="color:red;"></p>
+  </div>
+
+  <div class="section hidden" id="quiz">
+    <h2> Quiz Time!</h2>
+    <form id="quizForm">
+      <div id="questions"></div>
+      <button type="submit">Submit Answers</button>
+    </form>
+    <p id="loading" style="color:blue;"></p>
+  </div>
+
+  <div class="section hidden" id="result">
+    <h2> Result Summary</h2>
+    <div class="result" id="summary"></div>
+    <h3> JSON Output</h3>
+    <pre id="jsonOutput"></pre>
+  </div>
+
+</body>
+
+</html>
